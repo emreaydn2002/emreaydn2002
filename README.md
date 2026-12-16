@@ -13,33 +13,41 @@ I hold an MSc in Computer Engineering. My research interests include deep learni
 ## Technical Expertise
 
 | Area | Technologies |
-| --- | --- |
-| Backend engineering | Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs, OpenFeign |
-| Data and messaging | Oracle, SQL, Kafka, Redis |
-| Development and operations | Git, Maven, Docker, Kubernetes, Jenkins, Dynatrace |
-| AI and research | Python, Jupyter, PyTorch, TensorFlow, scikit-learn, OpenCV |
+| :--- | :--- |
+| **Backend engineering** | Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs, OpenFeign |
+| **Data and messaging** | Oracle, SQL, Kafka, Redis |
+| **Development and operations** | Git, Maven, Docker, Kubernetes, Jenkins, Dynatrace |
+| **AI and research** | Python, Jupyter, PyTorch, TensorFlow, scikit-learn, OpenCV |
 
 ## Research, Publications & Conference Presentations
 
 ### Journal Publications
 
-- [Deep Learning in Dental Imaging: Advances, Challenges, and Future](https://doi.org/10.1007/s11282-026-00939-1)  
-  **Emre Aydın**, Zuhal Can · *Oral Radiology* (Springer), 42(4), 853–879 (2026) · **First Author**  
-  Review of deep learning in dental imaging, covering model evaluation, validation, and barriers to clinical adoption.
-- [Explainable CNN–Radiomics Fusion and Ensemble Learning for Multimodal Lesion Classification in Dental Radiographs](https://doi.org/10.3390/diagnostics15161997)  
-  Zuhal Can, **Emre Aydın** · *Diagnostics* (MDPI), 15(16), 1997 (2025)  
-  The study evaluated CNN–radiomics fusion and XGBoost on 2,285 periapical radiographs, using Grad-CAM and SHAP for explainability. The published XGBoost ensemble achieved **97.16% accuracy** and **0.9914 AUC**. My contributions included study conceptualization, data curation, investigation, and validation.
+**[Deep Learning in Dental Imaging: Advances, Challenges, and Future](https://doi.org/10.1007/s11282-026-00939-1)**  
+**Emre Aydın**, Zuhal Can · *Oral Radiology* (Springer), 42(4), 853–879 (2026) · **First Author**
+
+Review of deep learning in dental imaging, covering model evaluation, validation, and barriers to clinical adoption.
+
+**[Explainable CNN–Radiomics Fusion and Ensemble Learning for Multimodal Lesion Classification in Dental Radiographs](https://doi.org/10.3390/diagnostics15161997)**  
+Zuhal Can, **Emre Aydın** · *Diagnostics* (MDPI), 15(16), 1997 (2025)
+
+We evaluated CNN–radiomics fusion with XGBoost on 2,285 periapical radiographs and used Grad-CAM and SHAP to explain predictions. The published ensemble achieved **97.16% accuracy** and **0.9914 AUC**.
+
+My contributions included study conceptualization, data curation, investigation, and validation.
 
 ### International Conference Presentations
 
-- **Explainable Multi-Modal CNN–Radiomics Ensemble for Dental Lesion Detection**  
-  **Emre Aydın**, Zuhal Can · 2nd International Symposium on Engineering, Design and Innovative Research (ISEDIR 2025) · May 14–15, 2025  
-  **First Author · Corresponding Author · Presenter.** I delivered the oral presentation at the online symposium hosted by Sinop University in Sinop, Türkiye. [Conference abstract, p. 27](https://isedir.sinop.edu.tr/wp-content/uploads/sites/290/2025/06/Abstract-Book-of-2nd-International-Symposium-of-Engineering-Design-and-Innovative-Research.pdf)
+**Explainable Multi-Modal CNN–Radiomics Ensemble for Dental Lesion Detection**  
+**Emre Aydın**, Zuhal Can · ISEDIR 2025 · May 14–15, 2025  
+**First Author · Corresponding Author · Presenter**
+
+I delivered the oral presentation at the 2nd International Symposium on Engineering, Design and Innovative Research, hosted online by Sinop University in Sinop, Türkiye. [Conference abstract, p. 27](https://isedir.sinop.edu.tr/wp-content/uploads/sites/290/2025/06/Abstract-Book-of-2nd-International-Symposium-of-Engineering-Design-and-Innovative-Research.pdf)
 
 ### Research Projects
 
-- **Fan Motor Controller System** · TÜBİTAK 2209-A Research Project  
-  A sensor-based server-room monitoring system that measures environmental conditions, controls fans automatically, and sends SMS and email notifications.
+**Fan Motor Controller System** · TÜBİTAK 2209-A Research Project
+
+A sensor-based server-room monitoring system that measures environmental conditions, controls fans automatically, and sends SMS and email notifications.
 
 ## Selected Projects
 
